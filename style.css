@@ -1,0 +1,49 @@
+:root{
+  font-family: "Open Sans", sans-serif;
+  text-align: left;
+}
+
+#page{
+  width: 1220px;
+}
+
+h1, h2{
+  color: #1B1B1B;
+  font-weight: bold;
+}
+
+h1{
+  font-size: 36px;
+}
+
+figcaption{
+  font-style: italic;
+  text-align: center;
+}
+
+h2{
+  font-size: 32px;
+}
+
+ol, ol + li{
+  font-size: 28px;
+  font-weight: bold;
+}
+
+p, ul{
+  font-size: 16px;
+  font-weight: 400;
+}
+
+ul {
+  font-weight: bold;
+}
+
+#description{
+  text-align: center;
+}
+
+footer{
+  text-align: center;
+  font-family: "Alice", serif;
+}
