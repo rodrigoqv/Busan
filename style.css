@@ -1,10 +1,14 @@
 :root{
   font-family: "Open Sans", sans-serif;
   text-align: left;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: left;
 }
 
 #page{
-  width: 1220px;
+  width: 1120px;
 }
 
 h1, h2{
@@ -13,17 +17,39 @@ h1, h2{
 }
 
 h1{
+  margin: 4px 0 40px 0;
   font-size: 36px;
 }
+
 
 figcaption{
   font-style: italic;
   text-align: center;
+  margin-top: 24px;
+}
+
+#title_list{
+  margin-top: 64px;
+  margin-bottom: 64px;
+}
+
+img{
+  margin-bottom: 20px;
+  width: 1120px;
+  margin-left: -40px;
 }
 
 h2{
   font-size: 32px;
+  margin-bottom: 2px;
+  margin-bottom: 8px;
 }
+
+#destinies{
+  margin-bottom: 40px;
+}
+
+h3{margin-bottom: 4px;}
 
 ol, ol + li{
   font-size: 28px;
@@ -35,15 +61,37 @@ p, ul{
   font-weight: 400;
 }
 
+img + li{
+  margin-left: -10px;
+}
+
+h3 + p{
+  margin-left: -30px;
+}
+
+
 ul {
   font-weight: bold;
 }
 
+#TB{
+  margin-top: 48px;
+  margin-bottom: 48px;
+}
+
 #description{
   text-align: center;
+  margin-top: 40px
 }
 
 footer{
   text-align: center;
   font-family: "Alice", serif;
+  margin-bottom: 48px;
+  margin-top: 64px;
+}
+
+#coracao{
+  margin: 0;
+  width: auto;
 }
